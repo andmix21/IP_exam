@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронная анкета</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <h1>Электронная анкета</h1>
+                <!-- Форма анкеты -->
+                <form id="regForm" novalidate>
+                    <!-- Имя -->
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Имя</label>
+                        <input type="text" class="form-control" id="name" placeholder="Иванов Иван">
+                        <div class="error" id="nameError"></div>
+                    </div>
+                    <!-- Почта -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Электронная почта</label>
+                        <input type="email" class="form-control" id="email" placeholder="ivanov@mail.ru">
+                        <div class="error" id="emailError"></div>
+                    </div>
+                    <!-- Пароль -->
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Пароль</label>
+                        <input type="password" class="form-control" id="password" placeholder="Не менее 8 символов">
+                        <div class="error" id="passwordError"></div>
+                    </div>
+                    <!-- Интересы -->
+                    <div class="mb-3">
+                        <label class="form-label d-block">Интересы</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input interest" type="checkbox" value="Спорт" id="i1">
+                            <label class="form-check-label" for="i1">Спорт</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input interest" type="checkbox" value="Музыка" id="i2">
+                            <label class="form-check-label" for="i2">Музыка</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input interest" type="checkbox" value="Программирование" id="i3">
+                            <label class="form-check-label" for="i3">Программирование</label>
+                        </div>
+                        <div class="error" id="interestError"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Отправить</button>
+                </form>
+                <!-- Блок для вывода результата -->
+                <div id="result" class="result mt-4"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
